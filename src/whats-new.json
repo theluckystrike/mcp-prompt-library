@@ -1,0 +1,20 @@
+{
+	"id": "mcp-prompt-library",
+	"name": "MCP Prompt Library",
+	"version": "1.0.0",
+	"changes": [],
+	"tip": "Run Open prompt library workbench from the command palette to substitute variables, check token budgets, and export local MCP prompt manifests.",
+	"thanks": "Hi, I am Michael, a solo developer in Poland. MCP Prompt Library is part of the NoteMods collection of focused local-first tools. Thank you for trying it in your vault.",
+	"related": [
+		{
+			"id": "claude-vault-bridge",
+			"name": "Claude Vault Bridge",
+			"blurb": "Compile scoped CLAUDE.md, AGENTS.md, and Cursor instruction packets from vault notes with session diff tracking."
+		},
+		{
+			"id": "bases-pivot-matrix",
+			"name": "Bases Pivot Matrix",
+			"blurb": "Build Excel-style pivot tables and cross-tab numeric aggregations directly for Obsidian Bases views."
+		}
+	]
+}

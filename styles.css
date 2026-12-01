@@ -1,0 +1,119 @@
+.mpl-modal {
+	max-width: 900px;
+}
+
+.mpl-controls {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+	gap: 8px;
+	margin-bottom: 10px;
+}
+
+.mpl-field {
+	display: flex;
+	flex-direction: column;
+	gap: 4px;
+}
+
+.mpl-field label {
+	font-size: var(--font-ui-smaller);
+	color: var(--text-muted);
+}
+
+.mpl-textarea {
+	min-height: 64px;
+	font-family: var(--font-monospace);
+	font-size: var(--font-ui-smaller);
+}
+
+.mpl-target-bar {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 6px;
+	margin-bottom: 10px;
+}
+
+.mpl-label {
+	font-size: var(--font-ui-smaller);
+	color: var(--text-muted);
+	margin-right: 4px;
+}
+
+.mpl-pill {
+	padding: 3px 10px;
+	border-radius: var(--radius-s);
+	font-size: var(--font-ui-smaller);
+}
+
+.mpl-pill.is-active {
+	background: var(--interactive-accent);
+	color: var(--text-on-accent);
+}
+
+.mpl-actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	margin-bottom: 10px;
+}
+
+.mpl-summary-bar {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 12px;
+	padding: 8px 10px;
+	margin-bottom: 10px;
+	border-radius: var(--radius-s);
+	background: var(--background-secondary);
+	font-size: var(--font-ui-small);
+}
+
+.mpl-stat {
+	color: var(--text-normal);
+}
+
+.mpl-stat-accent {
+	color: var(--text-accent);
+}
+
+.mpl-meta {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 12px;
+	margin-bottom: 6px;
+	font-size: var(--font-ui-smaller);
+	color: var(--text-muted);
+}
+
+.mpl-warn {
+	color: var(--text-error);
+}
+
+.mpl-preview {
+	max-height: 240px;
+	overflow: auto;
+	padding: 10px;
+	border-radius: var(--radius-s);
+	border: 1px solid var(--background-modifier-border);
+	background: var(--background-primary-alt);
+	font-size: var(--font-ui-smaller);
+}
+
+.mpl-diff-bar {
+	margin-top: 8px;
+	padding: 6px 10px;
+	border-radius: var(--radius-s);
+	background: var(--background-secondary);
+	font-size: var(--font-ui-smaller);
+}
+
+.mpl-empty {
+	padding: 16px;
+	text-align: center;
+	color: var(--text-muted);
+}
+
+.mpl-embed {
+	margin: 8px 0;
+}
